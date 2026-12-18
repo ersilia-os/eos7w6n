@@ -47,7 +47,7 @@ _10 of 5000 columns are shown_
 - **DockerHub**: [https://hub.docker.com/r/ersiliaos/eos7w6n](https://hub.docker.com/r/ersiliaos/eos7w6n)
 - **Docker Architecture:** `AMD64`, `ARM64`
 - **S3 Storage**: [https://ersilia-models-zipped.s3.eu-central-1.amazonaws.com/eos7w6n.zip](https://ersilia-models-zipped.s3.eu-central-1.amazonaws.com/eos7w6n.zip)
-- **Apptainer**: [https://models-sif.s3.eu-north-1.amazonaws.com/eos7w6n_v2.sif](https://models-sif.s3.eu-north-1.amazonaws.com/eos7w6n_v2.sif)
+- **Apptainer**: [https://models-sif.s3.eu-north-1.amazonaws.com/eos7w6n_v1.sif](https://models-sif.s3.eu-north-1.amazonaws.com/eos7w6n_v1.sif)
 
 ### Resource Consumption
 - **Model Size (Mb):** `428`

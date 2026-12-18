@@ -40,14 +40,14 @@
     "Contributor": "miquelduranfrigola",
     "Incorporation Date": "2021-09-22",
     "Last Packaging Date": "2026-08-31",
-    "Release": "v2.0.2",
+    "Release": "v1.0.0",
     "S3": "https://ersilia-models-zipped.s3.eu-central-1.amazonaws.com/eos7w6n.zip",
     "DockerHub": "https://hub.docker.com/r/ersiliaos/eos7w6n",
     "Docker Architecture": [
         "AMD64",
         "ARM64"
     ],
-    "Apptainer": "https://models-sif.s3.eu-north-1.amazonaws.com/eos7w6n_v2.sif",
+    "Apptainer": "https://models-sif.s3.eu-north-1.amazonaws.com/eos7w6n_v1.sif",
     "Model Size": 428.0,
     "Environment Size": 2406.0,
     "Image Size": 3710.32,
