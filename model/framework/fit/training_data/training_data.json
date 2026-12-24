@@ -1,0 +1,41 @@
+{
+  "eos_id": "eos7w6n",
+  "slug": "grover-embedding",
+  "task": "Representation",
+  "subtask": "Featurization",
+  "status": "unreleased",
+  "caveat": "GROVER's authors collected 11 million unlabelled molecules from ZINC15 and ChEMBL and held out 10% for validation, so about 10 million trained the model. The sample was never released, so nothing is stored.",
+  "licence_note": "No data is stored. The October record gives ChEMBL's CC-BY-SA-3.0 for the ChEMBL portion and NOASSERTION for the ZINC15 portion.",
+  "label_origin": "none",
+  "negatives": "none",
+  "training_subset": "none",
+  "data_match": "none",
+  "libraries": [
+    {
+      "name": "grover-pretraining-chembl",
+      "status": "unreleased",
+      "dataset_role": "self-supervised-pretraining",
+      "dataset": "GROVER pretraining set: ChEMBL portion (ChEMBL release unrecorded)",
+      "reason_code": "not_released",
+      "reason": "ChEMBL share of the 11M GROVER corpus; not released as a list.",
+      "evidence": "arXiv 2007.02835",
+      "confidence": "high"
+    },
+    {
+      "name": "grover-pretraining-zinc15",
+      "status": "unreleased",
+      "dataset_role": "self-supervised-pretraining",
+      "dataset": "GROVER pretraining set: ZINC15 portion (version not given)",
+      "reason_code": "not_released",
+      "reason": "About 10 million of the 11 million molecules collected from ZINC15 and ChEMBL trained GROVER-large; the split between sources is not reported. Only a tryout.csv example is shipped.",
+      "evidence": "arXiv 2007.02835 ('We collect 11 million (M) unlabelled molecules sampled from ZINC15 and Chembl'); ersilia-os/eos7w6n tree (grover_large.pt)",
+      "confidence": "high",
+      "note": "Labels are self-supervised (contextual property and motif prediction). The October record gives two reasons, corpus too large and not released; not_released is kept."
+    }
+  ],
+  "migration": {
+    "from": "October 2026 collection record (README and tables)",
+    "collected": "October 2026",
+    "converted": "2026-12-23"
+  }
+}
